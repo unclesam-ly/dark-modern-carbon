@@ -1,0 +1,39 @@
+<idea-plugin>
+  <id>com.github.unclesam-ly.dark-modern-carbon</id>
+  <name>Dark Modern Carbon</name>
+  <version>1.0.0</version>
+  <vendor email="tapecode55@gmail.com" url="https://github.com/unclesam-ly/dark-modern-carbon">Evan Liu</vendor>
+
+  <description><![CDATA[
+    <p><b>Dark Modern Carbon</b> is a pure-neutral carbon-black UI theme and editor color scheme for JetBrains IDEs, modified from the <b>VSCode Dark</b> series (<b>VSCode Dark Modern / Dark+</b>) to preserve its clean surface hierarchy without warm brown or blue color casts.</p>
+    <h3>Highlights</h3>
+    <ul>
+      <li><b>Balanced Neutral Surfaces:</b> Sidebar, top toolbar, status bar, tab strip, and terminal in <code>#131313</code>; editor canvas, gutter, and active tab in <code>#141414</code>; elevated popups and search bars in <code>#202020</code>; crisp 1px borders in <code>#262626</code>.</li>
+      <li><b>Readable Syntax Highlighting:</b> Vivid, high-clarity syntax colors crafted for Go, TypeScript, JavaScript, Python, Java, Kotlin, Rust, Markdown, SQL, and more.</li>
+      <li><b>Clean Editor Accents:</b> Subtle neutral caret row (<code>#1C1C1C</code>), sticky lines (<code>#191919</code>), indent guides (<code>#292929</code>), and clear VCS file status colors.</li>
+    </ul>
+    <h3>Acknowledgements &amp; Attribution</h3>
+    <p>This theme is modified from the <b>VSCode Dark</b> series (VSCode Dark Modern / VSCode Dark Brighter). Special thanks to <b>Dinesh Srinivasan</b> (<a href="https://github.com/dinbtechit/vscode-theme">dinbtechit/vscode-theme</a>, BSD 2-Clause License) and the <b>Visual Studio Code</b> team for the original Dark Modern palette and syntax highlighting foundation.</p>
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <h3>1.0.0</h3>
+    <ul>
+      <li>Initial release of Dark Modern Carbon theme and bundled editor color scheme.</li>
+      <li>Added pure-neutral carbon-black editor (<code>#141414</code>) and layered dark chrome (<code>#131313</code>) with 1px dividers (<code>#262626</code>).</li>
+      <li>Included harmonized sticky lines, read-only background, indent guides, and VCS file status colors.</li>
+    </ul>
+  ]]></change-notes>
+
+  <idea-version since-build="241"/>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider
+        id="unclesam-ly-dark-modern-carbon"
+        path="themes/dark_modern_carbon.theme.json"/>
+    <bundledColorScheme
+        id="unclesam-ly-dark-modern-carbon-scheme"
+        path="themes/dark_modern_carbon"/>
+  </extensions>
+</idea-plugin>

@@ -33,11 +33,13 @@ Place your 1280×800 IDE screenshots in `screenshots/` and link them here before
 ```text
 dark-modern-carbon/
 ├── build.sh                                   # Zero-dependency JAR packager
+├── LICENSE                                    # BSD 2-Clause License
+├── NOTICE.md                                  # Upstream attribution
 ├── README.md
-├── NOTICE.md                                  # Upstream attribution (BSD-2-Clause)
 ├── screenshots/                               # Put 1280x800 Marketplace screenshots here
 └── src/
     ├── META-INF/
+    │   ├── LICENSE                            # Bundled BSD 2-Clause License
     │   ├── plugin.xml                         # JetBrains Marketplace descriptor
     │   └── pluginIcon.svg                     # 40x40 plugin icon
     └── themes/
@@ -50,4 +52,4 @@ dark-modern-carbon/
 * **Based On:** Modified from the **VSCode Dark** series (**VSCode Dark Modern / VSCode Dark Brighter**).
 * **Special Thanks:** Grateful to **Dinesh Srinivasan** ([`dinbtechit/vscode-theme`](https://github.com/dinbtechit/vscode-theme), BSD 2-Clause License) and the **Visual Studio Code** team for their original Dark Modern palette and JetBrains syntax highlighting foundation.
 * **Author:** Evan Liu (`tapecode55@gmail.com`)
-* **License:** SPDX `BSD-2-Clause` (see `NOTICE.md`).
+* **License:** [BSD 2-Clause License](LICENSE) (see also [NOTICE.md](NOTICE.md)).
